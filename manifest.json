@@ -1,7 +1,29 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Barishal",
- "count": 64,
+ "count": 65,
  "entries": [
+  {
+   "entry_id": "h001956",
+   "wp_id": "1687",
+   "type": "hotels",
+   "slug": "hotel-dhanshiri-jhalokati",
+   "district": "Jhalokati",
+   "division": "Barishal",
+   "image_no": 1,
+   "repo": "Royal-Travel-Guide-Photos-Barishal",
+   "path_large": "hotels/jhalokati/hotel-dhanshiri-jhalokati/01-1200.webp",
+   "path_thumb": "hotels/jhalokati/hotel-dhanshiri-jhalokati/01-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/hotels/jhalokati/hotel-dhanshiri-jhalokati/01-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/hotels/jhalokati/hotel-dhanshiri-jhalokati/01-600.webp",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dhanshiri_Rest_House%2C_Jhalokati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source_domain": "upload.wikimedia.org",
+   "license": "CC BY-SA 4.0",
+   "credit": "Lonely Explorer",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Dhanshiri_Rest_House,_Jhalokati.jpg",
+   "alt_bn": "হোটেল ধানসিঁড়ি ঝালকাঠি",
+   "width": "900",
+   "height": "1200"
+  },
   {
    "entry_id": "h002464",
    "wp_id": "2228",
